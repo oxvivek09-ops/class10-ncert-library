@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Class 10 Study Library</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f6f9;
+    }
+    header {
+      background-color: #0047ab;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .search-bar {
+      text-align: center;
+      margin: 20px;
+    }
+    .search-bar input {
+      width: 80%;
+      max-width: 500px;
+      padding: 10px;
+      font-size: 16px;
+      border: 2px solid #0047ab;
+      border-radius: 5px;
+    }
+    .section-title {
+      font-size: 24px;
+      color: #0047ab;
+      margin: 20px;
+    }
+    .book-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      padding: 0 20px 40px;
+    }
+    .book-card {
+      background-color: white;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .book-card img {
+      width: 100px;
+      height: 140px;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+    .book-card a {
+      text-decoration: none;
+      color: #0047ab;
+      font-weight: bold;
+      display: block;
+      margin-top: 10px;
+    }
+    footer {
+      background-color: #0047ab;
+      color: white;
+      padding: 10px;
+      text-align: center;
+      margin-top: 40px;
+    }
+    @media (max-width: 600px) {
+      .search-bar input {
+        width: 95%;
+      }
+    }
+
+    /* Highlight hidden cards for search filtering */
+    .hidden {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Class 10 NCERT Library</h1>
+  <p>All Subjects · Hindi & English Medium · Sample Papers</p>
+</header>
+
+<!-- Exam Countdown Notice -->
+<section style="background-color: #fff3cd; padding: 15px; text-align: center;">
+  <strong style="color: #856404; font-size: 18px;">
+    📅 Class 10 Board Exams 2026 start on <span style="text-decoration: underline;">February 15, 2026</span>
+  </strong>
+  <p style="color: #856404;" id="countdown">Loading countdown...</p>
+</section>
+
+<!-- Search bar -->
+<div class="search-bar">
+  <input type="text" id="searchInput" placeholder="Search books, subjects, or papers...">
+</div>
+
+<main>
+
+<!-- English Medium Books -->
+<section>
+  <h2 class="section-title">📘 Class 10 NCERT Books (English Medium)</h2>
+  <div class="book-grid">
+    <div class="book-card">
+      <img src="https://ncert.nic.in/textbook/pdf/memh1dd.jpg" alt="Maths">
+      <a href="https://ncert.nic.in/textbook/pdf/memh1dd.zip" download>Download Maths</a>
+    </div>
+    <div class="book-card">
+      <img src="https://ncert.nic.in/textbook/pdf/iesc1dd.jpg" alt="Science">
+      <a href="https://ncert.nic.in/textbook/pdf/iesc1dd.zip" download>Download Science</a>
+    </div>
+    <div class="book-card">
+      <img src="https://ncert.nic.in/textbook/pdf/essc1dd.jpg" alt="Social Science">
+      <a href="https://ncert.nic.in/textbook/pdf/essc1dd.zip" download>Download Social Science</a>
+    </div>
+    <div class="book-card">
+      <img src="https://ncert.nic.in/textbook/pdf/beeh1dd.jpg" alt="English - First Flight">
+      <a href="https://ncert.nic.in/textbook/pdf/beeh1dd.zip" download>Download English (First Flight)</a>
+    </div>
+  </div>
+</section>
+
+<!-- Hindi Medium Books -->
+<section>
+  <h2 class="section-title">📗 कक्षा 10 पुस्तकें (हिंदी माध्यम)</h2>
+  <div class="book-grid">
+    <div class="book-card">
+      <img src="https://ncert.nic.in/textbook/pdf/hemh1dd.jpg" alt="गणित">
+      <a href="https://ncert.nic.in/textbook/pdf/hemh1dd.zip" download>डाउनलोड गणित</a>
+    </div>
+    <div class="book-card">
+      <img src="https://ncert.nic.in/textbook/pdf/hesc1dd.jpg" alt="विज्ञान">
+      <a href="https://ncert.nic.in/textbook/pdf/hesc1dd.zip" download>डाउनलोड विज्ञान</a>
+    </div>
+    <div class="book-card">
+      <img src="https://ncert.nic.in/textbook/pdf/hess1dd.jpg" alt="सामाजिक विज्ञान">
+      <a href="https://ncert.nic.in/textbook/pdf/hess1dd.zip" download>डाउनलोड सामाजिक विज्ञान</a>
+    </div>
+    <div class="book-card">
+      <img src="https://ncert.nic.in/textbook/pdf/kths1dd.jpg" alt="हिंदी क्षितिज">
+      <a href="https://ncert.nic.in/textbook/pdf/kths1dd.zip" download>डाउनलोड हिंदी (क्षितिज)</a>
+    </div>
+  </div>
+</section>
+
+<!-- Sample Papers Section -->
+<section>
+  <h2 class="section-title">📝 Sample Papers & Questions</h2>
+  <div class="book-grid">
+    <div class="book-card">
+      <img src="https://img.icons8.com/ios-filled/100/0047ab/test.png" alt="Sample Paper">
+      <a href="https://cbseacademic.nic.in/SQP_CLASSX_2023-24.html" target="_blank">CBSE Sample Papers</a>
+    </div>
+    <div class="book-card">
+      <img src="https://img.icons8.com/ios-filled/100/0047ab/test.png" alt="Important Questions">
+      <a href="https://www.learncbse.in/ncert-solutions-for-class-10/" target="_blank">Important Questions</a>
+    </div>
+    <div class="book-card">
+      <img src="https://img.icons8.com/ios-filled/100/0047ab/test.png" alt="Model Papers">
+      <a href="https://www.cbse.gov.in/cbsenew/question-paper.html" target="_blank">Model Papers</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>Created by VIVEK PANDEY (ARA BHOJPUR) | © 2025</p>
+</footer>
+
+<!-- Countdown & Search Script -->
+<script>
+  // Countdown Timer
+  const examDate = new Date("February 15, 2026 09:00:00").getTime();
+  const countdownFunction = setInterval(() => {
+    const now = new Date().getTime();
+    const distance = examDate - now;
+
+    if (distance < 0) {
+      document.getElementById("countdown").innerHTML = "🎓 Exam Day is here!";
+      clearInterval(countdownFunction);
+      return;
+    }
+
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const mins = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    const secs = Math.floor((distance % (1000 * 60)) / 1000);
+
+    document.getElementById("countdown").innerHTML =
+      `⏳ ${days} days ${hours} hrs ${mins} mins ${secs} secs left`;
+  }, 1000);
+
+  // Search Functionality
+  document.getElementById("searchInput").addEventListener("input", function () {
+    const query = this.value.toLowerCase();
+    document.querySelectorAll(".book-card").forEach(card => {
+      const text = card.textContent.toLowerCase();
+      card.classList.toggle("hidden", !text.includes(query));
+    });
+  });
+</script>
+
+</body>
+</html>
+<h2 class="https://www.learncbse.in/ncert-solutions-for-class-10-maths/">📖 NCERT Solutions</h2>
+<a href="your-all-books.zip" download class="download-all-btn">📦 Download All Books</a>
+<div style="background: #ffd700; text-align: center; padding: 8px; font-weight: bold;">
+  📢 New 2025-26 Sample Papers are available now!
+</div>
+<meta name="description" content="Free Class 10 NCERT Books PDF Download - Hindi & English Medium with Sample Papers and Solutions.">
+<meta name="keywords" content="NCERT Class 10 Books, CBSE, Free PDF, Hindi Medium, English Medium, Sample Papers, Class 10 Library">
+<section style="padding: 20px; background-color: #eef2f7;">
+  <h2 class="section-title">💬 Suggestion Box</h2>
+  <form action="https://formspree.io/f/yourFormID" method="POST" style="max-width: 500px; margin: auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
+    <label for="name" style="display: block; margin-bottom: 5px;">Your Name</label>
+    <input type="text" name="name" id="name" required style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px;">
+
+    <label for="email" style="display: block; margin-bottom: 5px;">Your Email</label>
+    <input type="email" name="email" id="email" required style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px;">
+
+    <label for="message" style="display: block; margin-bottom: 5px;">Subject</label>
+    <input type="subject" name="book name" id="subject" required style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px;">
+<meta name="description" content="Download Class 10 NCERT books in PDF – all subjects available in Hindi and English medium. Also includes sample papers, important questions, and solutions.">
+<meta name="keywords" content="Class 10 NCERT Books PDF, Hindi Medium, English Medium, Free Download, CBSE Sample Papers, NCERT Solutions, Class 10 Library">
+<meta name="author" content="Vivek Pandey">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Class 10 NCERT Library - Free PDF Download">
+<meta property="og:description" content="All Class 10 NCERT books in Hindi & English, sample papers, model questions, and exam countdown – all free.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yourdomain.com">
+<meta property="og:image" content="https://yourdomain.com/images/class10-ncert-cover.jpg">
+<nav style="text-align:center; margin-top:20px;">
+  <a href="class9.html">Class 9</a> |
+  <a href="index.html">Class 10</a> |
+  <a href="class11.html">Class 11</a> |
+  <a href="class12.html">Class 12</a>
+<button id="themeToggle" style="position: absolute; top: 20px; right: 20px; background: #fff; color: #0047ab; border: none; padding: 8px 12px; border-radius: 20px; cursor: pointer;">
+  🌙 Dark Mode
+</button>
+<div id="dailyTip" style="background: #d1e7dd; color: #0f5132; padding: 10px; text-align: center; font-weight: bold;">
+  📘 Loading tip of the day...
+</div>
+<a href="https://cbseresults.nic.in/" target="_blank" style="display: inline-block; margin-top: 10px; padding: 10px 15px; background-color: #fff; color: #0047ab; text-decoration: none; border-radius: 5px; font-weight: bold;">
+ 
+</a>
+<section>
+  <h2 class="section-title">🎓 CBSE Board Results</h2>
+  <div class="book-grid">
+    <div class="book-card">
+      <img src="https://img.icons8.com/external-flatarticons-flat-flatarticons/100/0047ab/external-result-back-to-school-flatarticons-flat-flatarticons.png" alt="CBSE Result">
+      <a href="https://cbseresults.nic.in/" target="_blank">View Class 10 Results</a>
+    </div>
+    <div class="book-card">
+      <img src="https://img.icons8.com/external-flatarticons-flat-flatarticons/100/0047ab/external-result-back-to-school-flatarticons-flat-flatarticons.png" alt="CBSE Result">
+      <a href="https://cbseresults.nic.in/" target="_blank">View Class 12 Results</a>
+    </div>
+   
+
+                   
+         <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0047ab" />
+
+
+
+
+
+
+
+
+
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('service-worker.js')
+      .then(function (reg) {
+        console.log('Service Worker Registered!', reg);
+      })
+      .catch(function (err) {
+        console.log('Service Worker registration failed: ', err);
+      });
+ 📁 your-website/
+ ├── index.html
+ ├── manifest.json
+ ├── service-worker.js
+ ├── icon-192.png
+ └── icon-512.png
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0047ab">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-512.png">
+<section style="padding: 20px; background-color: #f0f0f0;">
+  <h2>📩 Suggestion Box</h2>
+  <form id="suggestion-form">
+    <input type="text" id="name" placeholder="Your Name" required style="padding:10px; width: 250px;"><br><br>
+    <textarea id="suggestion" placeholder="Your Suggestion" required style="padding:10px; width: 300px; height: 100px;"></textarea><br><br>
+    <button type="submit" style="padding:10px 20px;">Submit</button>
+    <p id="msg" style="color: green; margin-top: 10px;"></p>
+  </form>
+</section>
+
+<script>
+  document.getElementById("suggestion-form").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const suggestion = document.getElementById("suggestion").value;
+    const msg = document.getElementById("msg");
+
+    fetch("YOUR_WEB_APP_URL_HERE", {
+      method: "POST",
+      body: JSON.stringify({ name, suggestion }),
+      headers: {
+        "Content-Type": "application/json"
+      }
+    })
+    .then(res => res.text())
+    .then(data => {
+      msg.textContent = "Thanks! Your suggestion was submitted.";
+      document.getElementById("suggestion-form").reset();
+    })
+    .catch(err => {
+      msg.style.color = "red";
+      msg.textContent = "Something went wrong. Try again later.";
+    });
+  });
+</script>
+
+<section style="text-align: center; margin: 40px 0;">
+  <a href="https://yourdomain.com/class10_books.zip" download>
+    <button style="
+      background-color: #0047ab;
+      color: white;
+      padding: 15px 25px;
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    ">
+      📦 Download All Class 10 Books (ZIP)
+    </button>
+  </a>
+</section>
+
+
+
+
+     
+
+
+
+
+
+
+
+     <section id="SALAAH" style="padding: 40px; max-width: 60000x; margin: auto;">
+  <h2 style="color: #0047ab; text-align: center;">💡 Suggestion Box</h2>
+  <div style="background: white; border-radius: 5000: 0 box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+    <form action="https://formspree.io/f/yourformid" method="POST">
+      <label for="name" style="font-weight: bold;">Name (optional):</label>
+      <input type="text" name="name" id="name" placeholder="Your name" style="width: 100%; padding: 12px; margin-bottom: 15px; border: 1.5px solid #ccc; border-radius: 80;">
+
+      <label for="message" style="font-weight: bold;">Your Suggestion:</label>
+      <textarea name="message" id="message" placeholder="Type your suggestion here..." rows="5" required style="width: 100%; padding: 12px; border: 1.5px solid #ccc; border-radius: 9px;"></textarea>
+
+      <button type="submit" style="margin-top: 20px; width: 100%; background-color: #0047ab; color: white; padding: 12px; border: none; border-radius: 8px; font-size: 16px; cursor: pointer;">
+        📩 Submit Suggestion
+      </button>
+    </form>
+  </div>
+</sectio
